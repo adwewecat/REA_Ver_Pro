@@ -595,7 +595,7 @@ Owner: maintainers · Status: in progress
       requirements summary now name Xcode, matching the guided step.
 - [x] Find Visual Studio's C++ tools on Windows when Visual Studio is installed outside Program
       Files (through the Visual Studio Installer's `ProgramData` instance state or developer
-      environment variables, #669, [PR #726](https://github.com/storytold/craft-anything/pull/726))
+      environment variables, #669, [PR #726](https://github.com/adwewecat/REA_Ver_Pro/pull/726))
       — claimed: riyaz, branch `bugfix/r1.6-windows-vs-cpp-tools`
 - [x] Turn off web and capture tools by default in restricted MCP mode (#856, #855).
 
@@ -1110,7 +1110,7 @@ Owner: open · Status: in progress
       headers, negative probes and stand-in cancellation on the current main
       — claimed: Afloat16, branch test/loopback-fixture-stability-20261103
       Revision `cd468aca`, synchronized with main `41d2175e`, passed
-      [full Linux CI](https://github.com/storytold/craft-anything/actions/runs/41765850311).
+      [full Linux CI](https://github.com/adwewecat/REA_Ver_Pro/actions/runs/41765850311).
       The fragmented-header regression withholds the final byte until the next read and keeps
       the existing request and response assertions. The request-encoding, negative-probe,
       cancellation and builder-discovery smoke checks passed in the same run.
@@ -1134,7 +1134,7 @@ Owner: open · Status: in progress
       At the sample cap, a usable answer can replace an unavailable 304 for the same path, query and request key;
       other requests keep their missing-body evidence. Refused bodies cannot replace that evidence.
       Compare complete samples before charging retained bytes, using #717's retained-budget accounting.
-      Historical revision `f79dc0bd` passed [full Linux CI](https://github.com/storytold/craft-anything/actions/runs/41793241151):
+      Historical revision `f79dc0bd` passed [full Linux CI](https://github.com/adwewecat/REA_Ver_Pro/actions/runs/41793241151):
       all five original metadata regressions and nine header and capacity regressions passed.
       All 24 combined replay regressions pass locally on the refresh onto `cf414ff4`.
       See this PR's checks for the refreshed revision's complete gate.
@@ -1144,7 +1144,7 @@ Owner: open · Status: in progress
 - [x] Enforce stand-in per-body and total byte budgets on the text that is actually retained after redaction;
       deduplicate consecutive samples before charging the capture budget.
       — claimed: Afloat16, branch bugfix/r3.11-standin-redacted-budget-20261103b
-      Revision `d601bc4e` passed [full Linux CI](https://github.com/storytold/craft-anything/actions/runs/41788735130):
+      Revision `d601bc4e` passed [full Linux CI](https://github.com/adwewecat/REA_Ver_Pro/actions/runs/41788735130):
       all four retained-budget regressions and six deduplication regressions passed.
 
 ### R3.12 Format parser correctness
@@ -1245,7 +1245,7 @@ Owner: open · Status: in progress
       their pool with a shared recovery probe limit, and distinguish missing ext indirect
       metadata from sparse holes.
       — claimed: Afloat16, branch bugfix/r3.12-parser-review-followups-main-20261104
-      Shared-budget revision `29c48e03` passed [full Linux CI](https://github.com/storytold/craft-anything/actions/runs/41762780268).
+      Shared-budget revision `29c48e03` passed [full Linux CI](https://github.com/adwewecat/REA_Ver_Pro/actions/runs/41762780268).
       The merge with main `41d2175e` awaits a new CI run.
 
 - [x] Keep DNS answer names inside their declared RDATA, including compressed names and MX

@@ -217,7 +217,7 @@ sudo apt-get install libxkbcommon-dev libwayland-dev libx11-dev libxrandr-dev li
 Después:
 
 ```sh
-git clone https://github.com/storytold/craft-anything && cd craft-anything
+git clone https://github.com/adwewecat/REA_Ver_Pro && cd craft-anything
 cargo run --release -p craft-anything                # the desktop app
 cargo install --path apps/craft-anything-cli         # the CLI, as `craft-anything-cli`
 craft-anything-cli doctor                            # checks the install, coding agents and engines
@@ -260,7 +260,7 @@ solo lo saca de la lista.
 >   vivo), verificaciones de comportamiento para apps y juegos, algunas herramientas de motor probadas
 >   solo contra sustitutos.
 > - **Publicado:** hay releases públicos con instaladores para Windows, macOS, Linux y FreeBSD en la
->   [página de Releases](https://github.com/storytold/craft-anything/releases); siguen siendo alfa.
+>   [página de Releases](https://github.com/adwewecat/REA_Ver_Pro/releases); siguen siendo alfa.
 > - **Siguiente:** el plan gestionado.
 >
 > [docs/STATUS.md](docs/STATUS.md) tiene el detalle y cómo se comprobó cada parte,
@@ -286,7 +286,7 @@ npm sin sus scripts de instalación, usa `npm install --ignore-scripts`.
 
 ## Descargas
 
-En GitHub, el [último release](https://github.com/storytold/craft-anything/releases/latest) tiene todas las compilaciones listadas abajo, y [todos los releases](https://github.com/storytold/craft-anything/releases) tienen las versiones anteriores y sus notas. `<ver>` en los nombres de archivo es el número de versión, y `SHA256SUMS.txt` lista una suma de verificación por archivo.
+En GitHub, el [último release](https://github.com/adwewecat/REA_Ver_Pro/releases/latest) tiene todas las compilaciones listadas abajo, y [todos los releases](https://github.com/adwewecat/REA_Ver_Pro/releases) tienen las versiones anteriores y sus notas. `<ver>` en los nombres de archivo es el número de versión, y `SHA256SUMS.txt` lista una suma de verificación por archivo.
 
 ### Windows
 
@@ -315,7 +315,7 @@ en su lugar:
 
 ```sh
 ver=0.2.0   # change this to the version you want
-curl -fLO "https://github.com/storytold/craft-anything/releases/download/v$ver/craft-anything-cli-$ver-macos-universal.zip"
+curl -fLO "https://github.com/adwewecat/REA_Ver_Pro/releases/download/v$ver/craft-anything-cli-$ver-macos-universal.zip"
 ditto -x -k "craft-anything-cli-$ver-macos-universal.zip" .
 mkdir -p ~/.local/bin
 mv "craft-anything-cli-$ver-macos-universal/craft-anything-cli" ~/.local/bin/
@@ -399,7 +399,7 @@ El AppImage también lleva la CLI: ejecuta `<AppImage> --cli <comando>` (por eje
   <a href="https://discord.gg/artcraft"><b>discord.gg/artcraft</b></a> ·
   <a href="https://getartcraft.com/">getartcraft.com</a> ·
   <a href="https://getartcraft.com/apps">Las Crafting Apps</a> ·
-  <a href="https://github.com/storytold/craft-anything">Craft Anything</a>
+  <a href="https://github.com/adwewecat/REA_Ver_Pro">Craft Anything</a>
 </p>
 
 ---
@@ -422,7 +422,7 @@ El AppImage también lleva la CLI: ejecuta `<AppImage> --cli <comando>` (por eje
 | <img src="https://raw.githubusercontent.com/storytold/cadcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.cadcraft.png" alt="" width="32" height="32"> | **CADCraft** | Diseño asistido por computadora | [GitHub](https://github.com/storytold/cadcraft) | [Sitio web](https://getartcraft.com/apps/cadcraft) |
 | <img src="https://raw.githubusercontent.com/storytold/gridcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.gridcraft.png" alt="" width="32" height="32"> | **GridCraft** | Hojas de cálculo y datos | [GitHub](https://github.com/storytold/gridcraft) | [Sitio web](https://getartcraft.com/apps/gridcraft) |
 | <img src="https://raw.githubusercontent.com/storytold/texturecraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.texturecraft.png" alt="" width="32" height="32"> | **TextureCraft** | Pintura de texturas 3D | [GitHub](https://github.com/storytold/texturecraft) | [Sitio web](https://getartcraft.com/apps/texturecraft) |
-| <img src="https://raw.githubusercontent.com/storytold/craft-anything/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.craft-anything.png" alt="" width="32" height="32"> | **Craft Anything** | Ver cómo funciona cualquier software y construir el tuyo | [GitHub](https://github.com/storytold/craft-anything) | [Sitio web](https://getartcraft.com/apps/craft-anything) |
+| <img src="https://raw.githubusercontent.com/adwewecat/REA_Ver_Pro/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.craft-anything.png" alt="" width="32" height="32"> | **Craft Anything** | Ver cómo funciona cualquier software y construir el tuyo | [GitHub](https://github.com/adwewecat/REA_Ver_Pro) | [Sitio web](https://getartcraft.com/apps/craft-anything) |
 | <img src="https://raw.githubusercontent.com/tangency-labs/solidcraft/main/assets/icons/app/linux/exports/hicolor/64x64/apps/io.tangencylabs.solidcraft.png" alt="" width="32" height="32"> | **SolidCraft** | CAD 3D paramétrico de Tangency Labs (app de la comunidad) | [GitHub](https://github.com/tangency-labs/solidcraft) | |
 
 <a id="license-and-credits"></a>

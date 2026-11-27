@@ -202,7 +202,7 @@ sudo apt-get install libxkbcommon-dev libwayland-dev libx11-dev libxrandr-dev li
 Sau đó:
 
 ```sh
-git clone https://github.com/storytold/craft-anything && cd craft-anything
+git clone https://github.com/adwewecat/REA_Ver_Pro && cd craft-anything
 cargo run --release -p craft-anything                # the desktop app
 cargo install --path apps/craft-anything-cli         # the CLI, as `craft-anything-cli`
 craft-anything-cli doctor                            # checks the install, coding agents and engines
@@ -242,7 +242,7 @@ chỉ xóa nó khỏi danh sách.
 > - **Mới một phần:** dựng bằng khóa API và các coding agent khác (đã dựng, chưa chạy trực tiếp),
 >   kiểm tra hành vi cho ứng dụng và trò chơi, vài công cụ engine mới chỉ kiểm tra với bản thay thế.
 > - **Đã phát hành:** bản phát hành công khai với trình cài đặt cho Windows, macOS, Linux và FreeBSD được
->   đăng trên [trang Releases](https://github.com/storytold/craft-anything/releases); chúng vẫn là alpha.
+>   đăng trên [trang Releases](https://github.com/adwewecat/REA_Ver_Pro/releases); chúng vẫn là alpha.
 > - **Tiếp theo:** gói managed.
 >
 > [docs/STATUS.md](docs/STATUS.md) có chi tiết và cách từng phần được kiểm tra,
@@ -264,7 +264,7 @@ chạy `npm install --ignore-scripts`.
 
 ## <a id="tai-xuong"></a>Tải xuống
 
-Trên GitHub, [bản phát hành mới nhất](https://github.com/storytold/craft-anything/releases/latest) có mọi bản dựng liệt kê bên dưới, và [tất cả bản phát hành](https://github.com/storytold/craft-anything/releases) có các phiên bản cũ hơn cùng ghi chú của chúng. `<ver>` trong tên tệp là số phiên bản, và `SHA256SUMS.txt` liệt kê checksum cho từng tệp.
+Trên GitHub, [bản phát hành mới nhất](https://github.com/adwewecat/REA_Ver_Pro/releases/latest) có mọi bản dựng liệt kê bên dưới, và [tất cả bản phát hành](https://github.com/adwewecat/REA_Ver_Pro/releases) có các phiên bản cũ hơn cùng ghi chú của chúng. `<ver>` trong tên tệp là số phiên bản, và `SHA256SUMS.txt` liệt kê checksum cho từng tệp.
 
 ### Windows
 
@@ -292,7 +292,7 @@ vì vậy hãy dùng cách sau:
 
 ```sh
 ver=0.2.0   # change this to the version you want
-curl -fLO "https://github.com/storytold/craft-anything/releases/download/v$ver/craft-anything-cli-$ver-macos-universal.zip"
+curl -fLO "https://github.com/adwewecat/REA_Ver_Pro/releases/download/v$ver/craft-anything-cli-$ver-macos-universal.zip"
 ditto -x -k "craft-anything-cli-$ver-macos-universal.zip" .
 mkdir -p ~/.local/bin
 mv "craft-anything-cli-$ver-macos-universal/craft-anything-cli" ~/.local/bin/
@@ -375,7 +375,7 @@ AppImage cũng mang theo CLI: chạy `<AppImage> --cli <lệnh>` (ví dụ
   <a href="https://discord.gg/artcraft"><b>discord.gg/artcraft</b></a> ·
   <a href="https://getartcraft.com/">getartcraft.com</a> ·
   <a href="https://getartcraft.com/apps">Các ứng dụng Crafting</a> ·
-  <a href="https://github.com/storytold/craft-anything">Craft Anything</a>
+  <a href="https://github.com/adwewecat/REA_Ver_Pro">Craft Anything</a>
 </p>
 
 ---
@@ -399,7 +399,7 @@ AppImage cũng mang theo CLI: chạy `<AppImage> --cli <lệnh>` (ví dụ
 | <img src="https://raw.githubusercontent.com/storytold/gridcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.gridcraft.png" alt="" width="32" height="32"> | **GridCraft** | Bảng tính và dữ liệu | [GitHub](https://github.com/storytold/gridcraft) | [Trang web](https://getartcraft.com/apps/gridcraft) |
 | <img src="https://raw.githubusercontent.com/storytold/texturecraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.texturecraft.png" alt="" width="32" height="32"> | **TextureCraft** | Vẽ texture 3D | [GitHub](https://github.com/storytold/texturecraft) | [Trang web](https://getartcraft.com/apps/texturecraft) |
 | <img src="https://raw.githubusercontent.com/storytold/materialcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.materialcraft.png" alt="" width="32" height="32"> | **MaterialCraft** | Vật liệu thủ tục dựa trên node | [GitHub](https://github.com/storytold/materialcraft) | [Trang web](https://getartcraft.com/apps/materialcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/craft-anything/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.craft-anything.png" alt="" width="32" height="32"> | **Craft Anything** | Xem bất kỳ phần mềm nào hoạt động ra sao, rồi tự dựng của riêng bạn | [GitHub](https://github.com/storytold/craft-anything) | [Trang web](https://getartcraft.com/apps/craft-anything) |
+| <img src="https://raw.githubusercontent.com/adwewecat/REA_Ver_Pro/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.craft-anything.png" alt="" width="32" height="32"> | **Craft Anything** | Xem bất kỳ phần mềm nào hoạt động ra sao, rồi tự dựng của riêng bạn | [GitHub](https://github.com/adwewecat/REA_Ver_Pro) | [Trang web](https://getartcraft.com/apps/craft-anything) |
 | <img src="https://raw.githubusercontent.com/tangency-labs/solidcraft/main/assets/icons/app/linux/exports/hicolor/64x64/apps/io.tangencylabs.solidcraft.png" alt="" width="32" height="32"> | **SolidCraft** | CAD 3D tham số của Tangency Labs (ứng dụng cộng đồng) | [GitHub](https://github.com/tangency-labs/solidcraft) | |
 
 

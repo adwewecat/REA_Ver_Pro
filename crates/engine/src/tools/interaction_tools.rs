@@ -1385,7 +1385,7 @@ mod tests {
             "git log --oneline -5",
             "git status",
             "npm run publish-docs",
-            "gh repo clone storytold/craft-anything",
+            "gh repo clone adwewecat/REA_Ver_Pro",
             "gh pr checkout 12",
             "gh run watch 42",
             "gh api repos/o/r/pulls -XGET",
